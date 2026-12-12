@@ -1,0 +1,5 @@
+event_id,depth_km,station,sp_s,apparent_distance_km,distance_km,residual_km
+A009,10.0,S1.AUDAR,1.34,2.68,11.14,-8.46
+A007,10.0,S1.AUMHS,2.25,14.86,16.81,-1.95
+A007,10.0,S1.AUMTS,3.97,30.1,20.13,9.97
+A007,10.0,S1.AUDAR,1.08,,29.84,

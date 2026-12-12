@@ -1,0 +1,1 @@
+event_id,origin_time,lat,lon,depth_km,depth_mode,n_stations,n_picks,n_P,n_S,rms_s,azimuthal_gap_deg,inside_station_hull,max_station_distance_km,max_p_travel_s,association_min_stations

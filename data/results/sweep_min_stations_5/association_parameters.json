@@ -1,0 +1,15 @@
+{
+  "min_stations": 5,
+  "min_p": 3,
+  "max_dist_km": 80.0,
+  "max_ptravel_s": 40.0,
+  "fixed_depth_km": 10.0,
+  "tol_s": 2.5,
+  "grid_step_deg": 0.1,
+  "depths_km": [
+    5.0,
+    10.0,
+    20.0,
+    30.0
+  ]
+}

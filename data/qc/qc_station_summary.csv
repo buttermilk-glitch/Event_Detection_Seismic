@@ -1,0 +1,11 @@
+net,sta,n_files,n_z_files,coverage_mean_pct,gap_total_s,n_flagged,qc_pass,qc_reason
+S1,AUSSC,21,7,100.0,0,0,True,OK
+S1,AUMTS,21,7,99.982,110.0,0,True,OK
+S1,AUGRF,21,7,99.936,385.45,0,True,OK
+S1,AUDAR,21,7,99.919,490.0,0,True,OK
+S1,AUPKL,21,7,99.893,650.78,0,True,OK
+S1,AUMAG,21,7,99.773,1374.08,0,True,OK
+S1,AUKSC,21,7,99.53,2841.71,0,True,OK
+S1,AUSMG,21,7,98.027,468.0,6,True,OK
+S1,AUMHS,21,7,97.114,17455.0,3,True,OK
+S1,AUMTC,21,7,92.643,44497.77,6,True,OK
